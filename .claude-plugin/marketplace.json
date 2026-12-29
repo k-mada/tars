@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "tars",
+  "owner": {
+    "name": "k-mada",
+    "url": "https://github.com/k-mada"
+  },
+  "description": "The tars SDLC pipeline as one Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "tars",
+      "source": "./",
+      "description": "Shared AI-native SDLC pipeline: stage skills, a docs-drift auditor agent, and guardrail hooks.",
+      "keywords": ["sdlc", "workflow", "beads", "guardrails"]
+    }
+  ]
+}

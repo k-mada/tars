@@ -1,0 +1,17 @@
+{
+  "name": "tars",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared AI-native SDLC layer: agent rules, a Claude Code plugin, and an adopt/doctor CLI.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "tars": "bin/tars.mjs"
+  },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "validate": "claude plugin validate ."
+  }
+}
