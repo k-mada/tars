@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "tars",
+  "description": "Shared AI-native SDLC pipeline: stage skills (start, self-review, PR, docs sync, adopt), a docs-drift auditor agent, and guardrail hooks.",
+  "version": "0.1.0",
+  "author": {
+    "name": "k-mada",
+    "url": "https://github.com/k-mada"
+  },
+  "homepage": "https://github.com/k-mada/tars",
+  "repository": "https://github.com/k-mada/tars",
+  "license": "UNLICENSED",
+  "keywords": ["sdlc", "workflow", "beads", "guardrails"]
+}
